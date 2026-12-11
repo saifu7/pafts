@@ -1,5 +1,7 @@
 # PAFTS: Please Aim For Team Sake
 
+**Play it now: https://pafts-game.vercel.app**
+
 A browser aim trainer for tactical shooters. No install, no build step: it's one `index.html` (all game code inline) plus `css/style.css`, with Three.js loaded from a CDN. It runs on GitHub Pages as-is, and you can also just double-click `index.html` (needs an internet connection for Three.js).
 
 ## Drills
